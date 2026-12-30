@@ -6,7 +6,7 @@
 
 <p align="center">
   Mention every member in a WhatsApp Web group chat by typing <code>@@</code>.<br />
-  A single-file browser userscript that runs locally in your tab with zero external requests.
+  A single-file browser userscript that runs locally in your tab with zero runtime network calls.
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@ The entire userscript lives in [`src/main.user.js`](src/main.user.js) (123 lines
 
 ## Privacy and security
 
-- **Zero network access:** The script declares `@grant none` and makes zero `fetch`, `XMLHttpRequest`, or external API calls.
+- **Zero runtime network access:** The script declares `@grant none` and makes zero `fetch`, `XMLHttpRequest`, or external API calls at runtime (the userscript metadata header includes a static `@icon` favicon URL fetched only by the userscript manager).
 - **No message sending:** It only populates the active input box; you review the mentions and press Enter yourself.
 - **Single-page match:** Execution is restricted to `https://web.whatsapp.com/*` via the userscript header.
 
